@@ -1,0 +1,6 @@
+run,hidden_dims,activation,lr,weight_decay,best_epoch,best_val_acc
+search_1,128-64,relu,0.2,0.0001,4,0.859900
+search_2,128-64,relu,0.1,0.001,4,0.847900
+search_3,256-128,relu,0.1,0.0001,4,0.869200
+search_4,128-64,tanh,0.1,0.0001,4,0.854700
+search_5,256-64,relu,0.05,0.0005,4,0.856200

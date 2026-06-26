@@ -1,0 +1,28 @@
+{
+  "test_accuracy": 0.883,
+  "model": "outputs\\best_model.npz",
+  "metadata": {
+    "config": {
+      "input_dim": 784,
+      "hidden_dims": [
+        256,
+        128
+      ],
+      "output_dim": 10,
+      "activation": "relu",
+      "seed": 42
+    },
+    "extra": {
+      "best_val_acc": 0.8937,
+      "best_epoch": 28,
+      "train_args": {
+        "epochs": 30,
+        "batch_size": 128,
+        "lr": 0.1,
+        "lr_decay": 0.92,
+        "weight_decay": 0.0001,
+        "seed": 42
+      }
+    }
+  }
+}
